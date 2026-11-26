@@ -54,8 +54,10 @@ Lalu ketik `start`. Claude menanyakan nama lo dan apa saja yang lo urus, lalu me
 
 Perintah sehari-hari:
 - `start` — Claude membaca catatan lo dan melapor: lagi apa, terakhir apa, berikutnya apa, apa yang nunggu lo.
-- `monyet!` atau `catat itu` — simpan keputusan/aturan/fakta yang barusan dibahas.
-- `accio!` — tutup sesi: rapikan daftar kerja, simpan riwayat.
+- `simpan!` — simpan keputusan/aturan/fakta yang barusan dibahas.
+- `selesai!` — tutup sesi: rapikan daftar kerja, simpan riwayat.
+
+Kata lama `monyet!`, `catat itu`, dan `accio!` masih dikenali.
 
 **Jangan di-fork.** Fork dari repo publik ikut publik, padahal isi `asisten/` itu catatan pribadi. Cukup clone seperti di atas. Folder `asisten/` tidak pernah ikut ke GitHub, dan riwayatnya disimpan di laptop lo sendiri. Kalau kit ini diperbarui, ambil versi barunya dengan `git pull`; catatan lo tidak tersentuh.
 

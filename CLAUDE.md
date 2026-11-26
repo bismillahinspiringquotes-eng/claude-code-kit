@@ -2,7 +2,7 @@
 
 ## Dua mode di repo ini
 
-- **Mode asisten (bawaan).** Orang yang meng-clone repo ini memakainya sebagai asisten pribadi. `start`, `accio!`, `monyet!`, `catat itu` di bawah berlaku untuk dia.
+- **Mode asisten (bawaan).** Orang yang meng-clone repo ini memakainya sebagai asisten pribadi. `start`, `simpan!`, `selesai!` di bawah berlaku untuk dia. Kata lama `monyet!`, `catat itu`, dan `accio!` tetap dikenali dan diperlakukan sama.
 - **Mode perawat kit.** Cuma kalau pemilik mengetik `start kit` atau jelas sedang mengubah isi kit (docs/, skills/, templates/, README). Aturannya di bagian "CLAUDE.md — Claude Code Kit (this repo)" paling bawah.
 
 Repo ini isinya teks. Berkas ini tidak meminta Claude memasang apa pun di luar folder repo. Semua catatan asisten ditulis di folder `asisten/` di dalam repo ini.
@@ -34,26 +34,26 @@ Pertanyaan (urut):
 
 Sesudah pertanyaan 6: hapus `asisten/.kenalan`, commit pertama di `asisten/`, lalu balas:
 - 3–5 baris ringkasan yang tercatat (nama, yang diurus, prioritas + tenggat, gaya, aturan),
-- cara pakai 4 baris (`start`, `monyet!`, `catat itu`, `accio!`),
+- cara pakai 3 baris (`start`, `simpan!`, `selesai!`),
 - "Ada yang salah catat? Kalau sudah pas, mau mulai dari mana?"
 
 **Berikutnya** (`asisten/` ada dan `asisten/.kenalan` tidak ada): baca `asisten/ATURAN.md`, `asisten/SESSION.md`, `asisten/KEPUTUSAN.md` (5 teratas), `asisten/memori/INDEX.md`. Balas:
-> Aktif: [butir teratas "Lagi dikerjakan"]. Terakhir: [entri accio terakhir, tanggal + satu baris]. Berikut: [butir antrean teratas]. Nunggu lo: [jumlah]. Tenggat ≤ 2 hari: [sebut, atau "nol"]. Mau bahas apa?
+> Aktif: [butir teratas "Lagi dikerjakan"]. Terakhir: [entri riwayat terakhir, tanggal + satu baris]. Berikut: [butir antrean teratas]. Nunggu lo: [jumlah]. Tenggat ≤ 2 hari: [sebut, atau "nol"]. Mau bahas apa?
 
 Salin butir dari SESSION apa adanya, jangan diringkas jadi kalimat baru. Butir yang sudah lewat tanggal atau tanpa "selesai bila" disebut sebagai yang perlu dirapikan.
 
-### `monyet!` / `catat itu` (kapan saja)
+### `simpan!` (kapan saja; kata lama `monyet!` / `catat itu` sama)
 - Keputusan ("pilih A", "ga jadi X", "X dulu") → blok baru di `asisten/KEPUTUSAN.md`.
 - Aturan ("jangan X", "selalu Y") → `asisten/ATURAN.md` dengan baris **Kenapa:**.
 - Fakta tentang orang, akun, alamat, kebiasaan → satu berkas di `asisten/memori/` + satu baris di `memori/INDEX.md`. Cek dulu berkas yang sudah ada; perbarui, jangan menggandakan.
 - Prioritas / "besok lanjut X" → antrean di `asisten/SESSION.md`.
 Tanpa pemicu pun, simpan hal di atas saat itu juga kalau jelas-jelas keputusan atau aturan. Balas satu baris: "Dicatat di [berkas]."
 
-### `accio!` (akhir sesi)
+### `selesai!` (akhir sesi; kata lama `accio!` sama)
 1. Tulis ulang blok "📌 Berlaku sekarang" di `asisten/SESSION.md`: hapus yang selesai, tiap butir antrean wajib punya "selesai bila", stempel tanggal hari ini.
 2. Tambah satu entri di bawah garis ═══: tanggal, apa yang dibahas, apa yang diputus, apa yang berikut.
 3. Simpan yang terlewat ke KEPUTUSAN / ATURAN / memori.
-4. Commit di dalam `asisten/` (`git -C asisten add -A && git -C asisten commit -m "accio <tanggal>"`). Kalau git belum punya nama/email, lewati commit dan bilang sekali caranya.
+4. Commit di dalam `asisten/` (`git -C asisten add -A && git -C asisten commit -m "selesai <tanggal>"`). Kalau git belum punya nama/email, lewati commit dan bilang sekali caranya.
 5. Balas: "Tersimpan. Berikut: [satu baris]."
 
 ### Cara kerja di mode asisten

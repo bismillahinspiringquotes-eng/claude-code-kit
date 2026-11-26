@@ -1,7 +1,7 @@
 # SESSION — [NAMA PEMILIK]
 
 ## 📌 Berlaku sekarang
-> Ditulis ulang tiap `accio!`, bukan ditambahi. Butir yang selesai dihapus dari sini.
+> Ditulis ulang tiap `selesai!`, bukan ditambahi. Butir yang selesai dihapus dari sini.
 > Diperbarui: [YYYY-MM-DD]
 
 **Lagi dikerjakan:**
@@ -17,4 +17,4 @@
 - [YYYY-MM-DD] [apa]
 
 ═══════════════════════════════════════
-## Riwayat accio (terbaru di bawah)
+## Riwayat sesi (terbaru di bawah)

@@ -60,11 +60,10 @@
 
 ## Trigger words  *(add when you have repeating session rituals)*
 - `start` → read this file + recent session state, brief status report
-- `accio!` → end-of-session ritual: update progress notes + save
-- `monyet!` → save strategic decisions to a DECISIONS file
-- `catat itu` → save what we just discussed to a memory file
+- `selesai!` → end-of-session ritual: update progress notes + save
+- `simpan!` → save decisions, rules, or what we just discussed to the right file
 
-> Why weird words like `monyet!`: they don't collide with normal conversation, so Claude knows they're commands.
+> Why the `!`: a bare word like "simpan" can appear in normal chat; the exclamation mark tells Claude it's a command.
 
 ## File map  *(add when your project has 3+ doc files)*
 - `[file]` → [what it owns]
